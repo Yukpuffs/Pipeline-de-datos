@@ -1,0 +1,21 @@
+ID_Usuario,Nombre_Completo,Cedula,Numero_Telefono,Correo_Electronico,Tipo_Pago,Numero_Tarjeta_Ultimos4,Banco,Fecha_Registro,Pais,Contrase�a
+1,Juan Carlos Rodríguez,1234567890,3101234567,juan.rodriguez@email.com,Tarjeta Crédito,4532,Bancolombia,1/15/2024,Colombia,K7mPx@9vL2nQ
+2,María Fernanda López,9876543210,3109876543,maria.lopez@email.com,Tarjeta Crédito,5412,Davivienda,1/18/2024,Colombia,jR4wF8tY#5bH
+3,Carlos Alberto Sánchez,1122334455,3201122334,carlos.sanchez@email.com,Transferencia Bancaria,N/A,Banco de Bogotá,1/20/2024,Colombia,9qZ2sD&mK6pL
+4,Ana Patricia Martínez,5566778899,3105566778,ana.martinez@email.com,Tarjeta Crédito,3789,BBVA,1/22/2024,Colombia,vN3xC!7hJ8wB
+5,Roberto José García,7788990011,3207788990,roberto.garcia@email.com,Tarjeta Débito,5421,Scotiabank,1/25/2024,Colombia,4rG5eT@2qM9s
+6,Gabriela Isabel Pérez,3344556677,3103344556,gabriela.perez@email.com,Tarjeta Crédito,4156,Banco Occidente,2/1/2024,Colombia,fL6dP#nK8vX1
+7,Fernando Luis Torres,9900112233,3209900112,fernando.torres@email.com,Tarjeta Crédito,5678,Caja Colombiana,2/3/2024,Colombia,2yJ9bW&3gF7t
+8,Sandra Alejandra Vargas,2233445566,3122233445,sandra.vargas@email.com,Transferencia Bancaria,N/A,Banco Pichincha,2/5/2024,Colombia,8sM4kR!5zQ1h
+9,Miguel Ángel Reyes,4455667788,3144556678,miguel.reyes@email.com,Tarjeta Crédito,4890,Colpatria,2/8/2024,Colombia,cV7eN@2pJ6d4
+10,Catalina Rosa Morales,6677889900,3166778899,catalina.morales@email.com,Tarjeta Débito,5534,Banco Falabella,2/10/2024,Colombia, aW3xL&8tF9bK
+11,Diego Fernando Castro,8899001122,3188990011,diego.castro@email.com,Tarjeta Crédito,3456,Bancolombia,2/12/2024,Colombia,cV7iN@2ooJ6d4
+12,Valentina Andrea Flores,1100223344,3110022334,valentina.flores@email.com,Transferencia Bancaria,N/A,Davivienda,2/15/2024,Colombia,K7mPppkja@9vL2nQ
+13,Andrés Mauricio Ruiz,3322445566,3133224456,andres.ruiz@email.com,Tarjeta Crédito,4723,Banco de Bogotá,2/18/2024,Colombia,K99mpoux@9vL2nQ
+14,Natalia Sofía Gutiérrez,5544667788,3155446678,natalia.gutierrez@email.com,Tarjeta Crédito,5890,BBVA,2/20/2024,Colombia,9qZ254osD&mK6pL
+15,Héctor Manuel Jiménez,7766889900,3177668899,hector.jimenez@email.com,Tarjeta Débito,4234,Scotiabank,2/22/2024,Colombia,9qZ2sD&mK6kkdl
+16,Lorena Patricia Ortiz,9988001122,3199880011,lorena.ortiz@email.com,Tarjeta Crédito,5123,Banco Occidente,2/25/2024,Colombia,9qZ2sD&mppqu6
+17,Javier Ricardo Navarro,1212334455,3212123344,javier.navarro@email.com,Transferencia Bancaria,N/A,Caja Colombiana,2/28/2024,Colombia,9qZ2sDiioep45
+18,Patricia Elena Domínguez,3434556677,3134345566,patricia.dominguez@email.com,Tarjeta Crédito,4567,Banco Pichincha,3/2/2024,Colombia,9qZ2sD00eouit
+19,Raúl David Mendoza,5656778899,3156567789,raul.mendoza@email.com,Tarjeta Crédito,5456,Colpatria,3/5/2024,Colombia,9564d2sD&mK6ldk
+20,Silvia Marcela Guerrero,7878990011,3178789900,silvia.guerrero@email.com,Tarjeta Débito,3890,Banco Falabella,3/8/2024,Colombia,9qZ2sD&openrm
