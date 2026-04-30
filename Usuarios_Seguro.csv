@@ -1,21 +1,21 @@
 ID_Usuario,Nombre_Completo,Cedula,Numero_Telefono,Correo_Electronico,Tipo_Pago,Numero_Tarjeta_Ultimos4,Banco,Fecha_Registro,Pais,Contraseña,Contraseña_Hash
-1,Juan Carlos Rodr­guez,1234567890,3101234567,juan.rodriguez@email.com,Tarjeta Credito,4532.0,Bancolombia,1/15/2024,Colombia,K7mPx@9vL2nQ,$2b$12$qcs7iciQh/Oh8TxzoDo6VeKBRBU4aXnbY9o7iRjqgqMYm7ZI9n79C
-2,Mar­a Fernanda Lopez,9876543210,3109876543,maria.lopez@email.com,Tarjeta Credito,5412.0,Davivienda,1/18/2024,Colombia,jR4wF8tY#5bH,$2b$12$2FaEDTYDnfTUV4ZxJKlSLuS3mXLibxt7INaDfjGbZtvWVXTXeuJHO
-3,Carlos Alberto Sanchez,1122334455,3201122334,carlos.sanchez@email.com,Transferencia Bancaria,,Banco de Bogota,1/20/2024,Colombia,9qZ2sD&mK6pL,$2b$12$LYQkQHFC7KqrBw9e1nJysux1dNQp/5YWv57HHgZfzJ1HTg8Q6X5GK
-4,Ana Patricia Mart­nez,5566778899,3105566778,ana.martinez@email.com,Tarjeta Credito,3789.0,BBVA,1/22/2024,Colombia,vN3xC!7hJ8wB,$2b$12$dW/StV4HdsJWQS7.ABpUC.hdjhygHu3R9qi38vYbRVmTqqzLooGHq
-5,Roberto Jose Garc­a,7788990011,3207788990,roberto.garcia@email.com,Tarjeta Debito,5421.0,Scotiabank,1/25/2024,Colombia,4rG5eT@2qM9s,$2b$12$Ft9s143xkeCWt5t9cnML/.3KGvryEYXbgu21RIce5jL9Vu6BUAzDq
-6,Gabriela Isabel Perez,3344556677,3103344556,gabriela.perez@email.com,Tarjeta Credito,4156.0,Banco Occidente,2/1/2024,Colombia,fL6dP#nK8vX1,$2b$12$.bmIXj8GsoMGJzpAucztCuomtM8xH0nIwFgwe8ANqKnj3pGuUmAQi
-7,Fernando Luis Torres,9900112233,3209900112,fernando.torres@email.com,Tarjeta Credito,5678.0,Caja Colombiana,2/3/2024,Colombia,2yJ9bW&3gF7t,$2b$12$CcB2tshNq5x1zOFlZQJ3TeVdr6k6xXOC4N8oYN3d3vARPZZqBxmFq
-8,Sandra Alejandra Vargas,2233445566,3122233445,sandra.vargas@email.com,Transferencia Bancaria,,Banco Pichincha,2/5/2024,Colombia,8sM4kR!5zQ1h,$2b$12$hbxrodR1eQuf8jLOUc1Yr.dsuyYKDscROyx2OdTRqYl7npIjm1Aee
-9,Miguel ngel Reyes,4455667788,3144556678,miguel.reyes@email.com,Tarjeta Credito,4890.0,Colpatria,2/8/2024,Colombia,cV7eN@2pJ6d4,$2b$12$EMck7fTfS8ZB30mpS0dDJeGYRH47KvBphWsGU/ixaozi8o/NjX0kO
-10,Catalina Rosa Morales,6677889900,3166778899,catalina.morales@email.com,Tarjeta Debito,5534.0,Banco Falabella,2/10/2024,Colombia, aW3xL&8tF9bK,$2b$12$TlYdCJ6w33y9.BJAN3mC0OaDlE17d/gcLV9jX6IwwLNqYno069/Ti
-11,Diego Fernando Castro,8899001122,3188990011,diego.castro@email.com,Tarjeta Credito,3456.0,Bancolombia,2/12/2024,Colombia,cV7iN@2ooJ6d4,$2b$12$VWupFk6lPHnY2DLukV06TO09ldtj.I5TwxvRhW9i6s7sA4c8.7PFO
-12,Valentina Andrea Flores,1100223344,3110022334,valentina.flores@email.com,Transferencia Bancaria,,Davivienda,2/15/2024,Colombia,K7mPppkja@9vL2nQ,$2b$12$mizA6dKus4w8H.SlaBfij.8hOrwEv.Ng/Sx7LXQzbEydPsBcu92Oa
-13,Andres Mauricio Ruiz,3322445566,3133224456,andres.ruiz@email.com,Tarjeta Credito,4723.0,Banco de Bogota,2/18/2024,Colombia,K99mpoux@9vL2nQ,$2b$12$50uJ5QJKaB0o0ammn6MgF.yrEqn3HPc/g3JMIsszg72iLj8HOytkm
-14,Natalia Sof­a Gutierrez,5544667788,3155446678,natalia.gutierrez@email.com,Tarjeta Credito,5890.0,BBVA,2/20/2024,Colombia,9qZ254osD&mK6pL,$2b$12$ZPcjgYn7Iq/6/8uvKPtCVe8NxQyTzSL.vuvMXLeyw30LxvmpvGH7G
-15,Hector Manuel Jimenez,7766889900,3177668899,hector.jimenez@email.com,Tarjeta Debito,4234.0,Scotiabank,2/22/2024,Colombia,9qZ2sD&mK6kkdl,$2b$12$Z1/WaJH/EpqmrLAHEZjRauVkkC3LI8uCP8pM0fgfT0r1dUCmAy2zK
-16,Lorena Patricia Ortiz,9988001122,3199880011,lorena.ortiz@email.com,Tarjeta Credito,5123.0,Banco Occidente,2/25/2024,Colombia,9qZ2sD&mppqu6,$2b$12$ZfptXdRNOmu1spjJVmuYb.gxdDq/PioAPkzyrY2UTqr1Bxz94cCDW
-17,Javier Ricardo Navarro,1212334455,3212123344,javier.navarro@email.com,Transferencia Bancaria,,Caja Colombiana,2/28/2024,Colombia,9qZ2sDiioep45,$2b$12$vdMue7kVkp3n7evCV63M5OzhBaxHr.aJV2El0.FhphlkwA8Oi9Ad2
-18,Patricia Elena Dom­nguez,3434556677,3134345566,patricia.dominguez@email.com,Tarjeta Credito,4567.0,Banco Pichincha,3/2/2024,Colombia,9qZ2sD00eouit,$2b$12$GW7S/Wk65ZdptZTpMkUQSOX4s6IFztJ8TD3J9KKjruAbt343355lu
-19,Raºl David Mendoza,5656778899,3156567789,raul.mendoza@email.com,Tarjeta Credito,5456.0,Colpatria,3/5/2024,Colombia,9564d2sD&mK6ldk,$2b$12$wDqWW7BGzKw0QlF2/idJi.Q/xddYMXcgLbKGJrtFRhL/upnapgPGu
-20,Silvia Marcela Guerrero,7878990011,3178789900,silvia.guerrero@email.com,Tarjeta Debito,3890.0,Banco Falabella,3/8/2024,Colombia,9qZ2sD&openrm,$2b$12$F1w8rvr2lbMnIkP0nVEETe3Kpr7l4v9U1cJZgiLgjXfoKcSaASsTK
+1,Juan Carlos Rodr­guez,1234567890,3101234567,juan.rodriguez@email.com,Tarjeta Credito,4532.0,Bancolombia,1/15/2024,Colombia,K7mPx@9vL2nQ,$2b$12$u17cgwKKtLErkiHUUcjLHeAzaQ7A.WCRs3iPeaE5Yg25srIyC2gXS
+2,Mar­a Fernanda Lopez,9876543210,3109876543,maria.lopez@email.com,Tarjeta Credito,5412.0,Davivienda,1/18/2024,Colombia,jR4wF8tY#5bH,$2b$12$QF7IYIRR1Inq3pliEzo8EOieB280qzznWow4HJ5/hpYQt.gkpHTri
+3,Carlos Alberto Sanchez,1122334455,3201122334,carlos.sanchez@email.com,Transferencia Bancaria,,Banco de Bogota,1/20/2024,Colombia,9qZ2sD&mK6pL,$2b$12$ifQaqDWxNnIRYaFqhRYBzunIcus/tuK9d.4VATjFo1S6Eyns4hKiC
+4,Ana Patricia Mart­nez,5566778899,3105566778,ana.martinez@email.com,Tarjeta Credito,3789.0,BBVA,1/22/2024,Colombia,vN3xC!7hJ8wB,$2b$12$hO7RzmvE8zRQggg5RiZnH.IzdpLuaGyXtLFV3v2BCEfWMuyxKLIaW
+5,Roberto Jose Garc­a,7788990011,3207788990,roberto.garcia@email.com,Tarjeta Debito,5421.0,Scotiabank,1/25/2024,Colombia,4rG5eT@2qM9s,$2b$12$Akgp3WAr5WF686hPdbaNBO/gpesRURZ/c5qqdbzOyrQ87tNjBh3Ba
+6,Gabriela Isabel Perez,3344556677,3103344556,gabriela.perez@email.com,Tarjeta Credito,4156.0,Banco Occidente,2/1/2024,Colombia,fL6dP#nK8vX1,$2b$12$phP9dlivbFn04BaChqxnmO6eNJyA3ZY0BKQGyGu3o6L1M9uoFc5hq
+7,Fernando Luis Torres,9900112233,3209900112,fernando.torres@email.com,Tarjeta Credito,5678.0,Caja Colombiana,2/3/2024,Colombia,2yJ9bW&3gF7t,$2b$12$Oj91/YKtAxBNIYUtqDCJguT0F7kQvRfPa6GktOmeNxY614jb49Z9y
+8,Sandra Alejandra Vargas,2233445566,3122233445,sandra.vargas@email.com,Transferencia Bancaria,,Banco Pichincha,2/5/2024,Colombia,8sM4kR!5zQ1h,$2b$12$iDen4n8YAN0B3Ewq53IDEuYiX2MIVGH9wa/ahenmtHkYJGN07J99K
+9,Miguel ngel Reyes,4455667788,3144556678,miguel.reyes@email.com,Tarjeta Credito,4890.0,Colpatria,2/8/2024,Colombia,cV7eN@2pJ6d4,$2b$12$EhNSj1Mg0YK/7Bgdctv/MOMps1eDjcq9T2bbVPwkoGtVXDL971rG2
+10,Catalina Rosa Morales,6677889900,3166778899,catalina.morales@email.com,Tarjeta Debito,5534.0,Banco Falabella,2/10/2024,Colombia, aW3xL&8tF9bK,$2b$12$t9Q4AifArG.nVykudcoVyOVLXt1NnTi7RJLGyIGHVaidKYShm122u
+11,Diego Fernando Castro,8899001122,3188990011,diego.castro@email.com,Tarjeta Credito,3456.0,Bancolombia,2/12/2024,Colombia,cV7iN@2ooJ6d4,$2b$12$ktFIKViSQVncauQXbxVnCOiKGqpF9YX2SSg/EH/cuU0/ziT4.3Fuq
+12,Valentina Andrea Flores,1100223344,3110022334,valentina.flores@email.com,Transferencia Bancaria,,Davivienda,2/15/2024,Colombia,K7mPppkja@9vL2nQ,$2b$12$/jQ/EUSuEb1JUWLHLXSghumtk.EoB6c4/juZD7q9a8U6//EUnrLlC
+13,Andres Mauricio Ruiz,3322445566,3133224456,andres.ruiz@email.com,Tarjeta Credito,4723.0,Banco de Bogota,2/18/2024,Colombia,K99mpoux@9vL2nQ,$2b$12$.EkU9JCetm7F1uQC01ysaO4htgYW9kwum1o4nBaDcHsfdt4SN0AXa
+14,Natalia Sof­a Gutierrez,5544667788,3155446678,natalia.gutierrez@email.com,Tarjeta Credito,5890.0,BBVA,2/20/2024,Colombia,9qZ254osD&mK6pL,$2b$12$f/D56ozbtg3OVvQ8BNXTxOkaFaMFknkhcv5vaBtBv5uecd06XsxCq
+15,Hector Manuel Jimenez,7766889900,3177668899,hector.jimenez@email.com,Tarjeta Debito,4234.0,Scotiabank,2/22/2024,Colombia,9qZ2sD&mK6kkdl,$2b$12$mE/qQicmoIKBtEujnpJHP.9q/t5EErEN0niYr5NGRL0LLf0PsEV9.
+16,Lorena Patricia Ortiz,9988001122,3199880011,lorena.ortiz@email.com,Tarjeta Credito,5123.0,Banco Occidente,2/25/2024,Colombia,9qZ2sD&mppqu6,$2b$12$Z7iQG.1uIvAu.00ZTgKRNep6Vxv9aVRPkxSITZx2I3v1tcae.hF5y
+17,Javier Ricardo Navarro,1212334455,3212123344,javier.navarro@email.com,Transferencia Bancaria,,Caja Colombiana,2/28/2024,Colombia,9qZ2sDiioep45,$2b$12$rH3qT.nUGbU.aMC4ELKVpOTdj5kAarBkYrbB6SN8lMcD01elyt/wO
+18,Patricia Elena Dom­nguez,3434556677,3134345566,patricia.dominguez@email.com,Tarjeta Credito,4567.0,Banco Pichincha,3/2/2024,Colombia,9qZ2sD00eouit,$2b$12$JiGtR4t8/yS2.xVOR/4AB.vTwgaYRLcU8FzyD4G4V1DEXejlDK63y
+19,Raºl David Mendoza,5656778899,3156567789,raul.mendoza@email.com,Tarjeta Credito,5456.0,Colpatria,3/5/2024,Colombia,9564d2sD&mK6ldk,$2b$12$fuBgY8bUM5/h.wo2Twik1.gycNcwE0BL52PnLR.k1YzKf2CaVykXS
+20,Silvia Marcela Guerrero,7878990011,3178789900,silvia.guerrero@email.com,Tarjeta Debito,3890.0,Banco Falabella,3/8/2024,Colombia,9qZ2sD&openrm,$2b$12$ilzEUPjCA/nB99RYXCsRE.GgoNyA2UaXLe4i5VkoMDXAAc0gAvMga

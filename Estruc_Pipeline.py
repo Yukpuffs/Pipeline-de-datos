@@ -57,13 +57,14 @@ print(f"Total de registros: {len(df_filtrado)}")
 
 #-------------------------------------------------Enmascarar Datos---------------------------------------------------------
 
+#------Hasheo de contraseña-----------
 def generar_contrasena(longitud=12):
     caracteres = string.ascii_letters + string.digits + "!@#$%^&*"
     return ''.join(secrets.choice(caracteres) for _ in range(longitud))
 
 # Hashear con bcrypt
 def hashear_contrasena(contrasena):
-    return bcrypt.hashpw(contrasena.encode(), bcrypt.gensalt()).decode()
+    return bcrypt.hashpw(contrasena.encode(), bcrypt.gensalt()).decode() # Hashea contraseña utilizando salt 
 
 # Aplicar a cada usuario
 df['Contraseña_Temporal'] = [generar_contrasena() for _ in range(len(df))]
@@ -74,5 +75,7 @@ df_guardar = df.drop('Contraseña_Temporal', axis=1)
 df_guardar.to_csv('Usuarios_Seguro.csv', index=False, encoding='utf-8')
 
 print("Usuarios guardados con contraseñas hasheadas")
+
+#-------Datos personales-------
 
 
