@@ -67,11 +67,11 @@ def hashear_contrasena(contrasena):
     return bcrypt.hashpw(contrasena.encode(), bcrypt.gensalt()).decode() # Hashea contraseña utilizando salt 
 
 # Aplicar a cada usuario
-df['Contraseña_Temporal'] = [generar_contrasena() for _ in range(len(df))]
-df['Contraseña_Hash'] = df['Contraseña_Temporal'].apply(hashear_contrasena)
+df['Contrasena_Temporal'] = [generar_contrasena() for _ in range(len(df))]
+df['Contrasena_Hash'] = df['Contrasena_Temporal'].apply(hashear_contrasena)
 
 # Guardar sin las contraseñas en texto plano
-df_guardar = df.drop('Contraseña_Temporal', axis=1)
+df_guardar = df.drop('Contrasena_Temporal', axis=1)
 df_guardar.to_csv('Usuarios_Seguro.csv', index=False, encoding='utf-8')
 
 print("Usuarios guardados con contraseñas hasheadas")
